@@ -2,7 +2,11 @@ Just My Socks 苹果电脑怎么用？Just My Socks Windows 怎么用？Just My 
 
 ## Just My Socks 使用教程
 
-打开 Just My Socks 官网（[点击直达 Just My Socks 官网](http://affpass.xyz/github/jms/all)），点击右上方的 Login 登录后，依次点击 Support -> Knowledgebase，之后可以看到 Just My Socks 官方分享的若干文章（一共要先登录才能看到）：
+首先是购买 Just My Socks：[Just My Socks 新用户注册与使用教程，支持支付宝付款](https://github.com/freeoverthewall/justmysocks/wiki/Just-My-Socks-%E6%96%B0%E7%94%A8%E6%88%B7%E6%B3%A8%E5%86%8C%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B%EF%BC%8C%E6%94%AF%E6%8C%81%E6%94%AF%E4%BB%98%E5%AE%9D%E4%BB%98%E6%AC%BE)
+
+接着查看自己的 Just My Socks 连接信息：[Just My Socks 连接信息查看教程（服务器 IP 地址、端口、加密方式、密码等）](https://github.com/freeoverthewall/justmysocks/wiki/Just-My-Socks-%E8%BF%9E%E6%8E%A5%E4%BF%A1%E6%81%AF%E6%9F%A5%E7%9C%8B%E6%95%99%E7%A8%8B%EF%BC%88%E6%9C%8D%E5%8A%A1%E5%99%A8-IP-%E5%9C%B0%E5%9D%80%E3%80%81%E7%AB%AF%E5%8F%A3%E3%80%81%E5%8A%A0%E5%AF%86%E6%96%B9%E5%BC%8F%E3%80%81%E5%AF%86%E7%A0%81%E7%AD%89%EF%BC%89)
+
+之后打开 Just My Socks 官网（[点击直达 Just My Socks 官网](http://affpass.xyz/github/jms/all)），点击右上方的 Login 登录后，依次点击 Support -> Knowledgebase，之后可以看到 Just My Socks 官方分享的若干文章（一共要先登录才能看到）：
 
 ![Just My Socks how to use.png](https://i.loli.net/2021/01/01/Mi6ZK53Gojk8YCm.png)
 
